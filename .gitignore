@@ -1,0 +1,121 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.__pycache__
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Variables
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project Specific - Uploaded Documents
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Cache directory (ignore cached files but keep structure)
+data/cached_chunks/*
+!data/cached_chunks/.gitkeep
+
+# Vanna ChromaDB storage
+data/vanna_chromadb/
+
+# Allow SQL schema and scripts
+!data/sql/
+!data/*.py
+!data/**/*.sql
+
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Model artifacts
+*.h5
+*.pkl
+*.joblib
+
+# Evaluation results
+evaluation_results.json
+
+# Claude Code
+.claude/
+!.claude/settings.local.json
+claude.md
+
+notebooks/*# Log files
+*.log
+*.log.*
+logs/*.log
+logs/*.log.*
+!logs/.gitkeep
+
+
+docs/*
+
+notebooks/database_relationships_tutorial.ipynb
+notebooks/vanna_ai_text_to_sql_tutorial_legacy.ipynb
+notebooks/vanna_ai_text_to_sql_tutorial.ipynb
+
+.gitignore
+
+.claude/*
+CLAUDE.md
+
+app/services/sql_service.py.backup_vanna0x
+
+DEPLOYMENT.md
+LAMBDA_LAYERS.md
+
+deploy_docs/*.venv/
+
+
+.env
+.env.example
+.env.local
+*.csv
+notes.txt
+*_accessKeys.*
+*_keys.*
+*.key
+*.pem
+*.rag-text2sql-project_accessKeys.csv
+
