@@ -1,5 +1,5 @@
 """
-Configuration management using Pydantic Settings.
+Configuration management using Pydantic Settings .
 Loads environment variables from .env file.
 """
 
